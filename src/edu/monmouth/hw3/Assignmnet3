@@ -1,0 +1,5 @@
+1. The Method put() is used when adding a key-value pair to a HashMap, it calls hashCode() and equals()to check if it should create a new pair or update an existing one.
+2. HashMap's remove() and contains() functions call hashCode and equals to check if the key is in the map.
+3. By ensuring an object’s equals() and hashCode() methods are consistent, two different instances of the same class that have the same properties should always have the same hashCode() output and should always be equal to each other.
+4. HashMaps are unsynchronized, accept a null key and many null values. HashTable is synchronized and does not accept null keys or values.
+5. A default HashMap() constructor creates a HashMap with a capacity of 16 with a load factor of 0.75
